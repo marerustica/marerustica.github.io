@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="escala-largura" content="1520">
+  <title>Maré Rústica · Móveis rústicos e decorações em Praia Grande</title>
+  <meta name="claude:search" content="Site de uma loja de móveis rústicos de madeira e decorações. Uma poltrona em 3D gira na frente do nome gigante, e abaixo vêm a vitrine de peças com fotos, uma galeria da loja que abre em tela cheia, perguntas frequentes e o rodapé com contato pelo WhatsApp. Página de loja, catálogo de móveis, site institucional.">
+  <meta name="description" content="Maré Rústica: móveis de madeira e decorações em Praia Grande (SP). Mesas, cadeiras, armários, banquetas e peças para a varanda, prontos na loja.">
+  <meta name="theme-color" content="#eae3d7">
+  <link rel="icon" href="./marca.svg" type="image/svg+xml">
+  <link rel="preload" href="./fonts/parkinsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- primeira pintura: o papel já na cor certa, o nome gigante e os textos no lugar. A folha do site vem em <link>
+       (segura a pintura até chegar), nunca pelo JS. Enquanto a poltrona baixa, o hero é só o papel e a linha de carga
+       (classe .carregando); a poltrona e os textos entram juntos. O que entra por marco só se esconde com o JS no ar
+       (classe .js): se ele não subir em 4 s, a trava cai e a página aparece inteira. -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js', 'carregando');
+      var tema = new URLSearchParams(location.search).get('tema');
+      if (tema) d.setAttribute('data-tema', tema);
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido');
+      setTimeout(function () { if (!window.__dowelViva) d.classList.remove('js', 'carregando'); }, 4000);
+    })();
+  </script>
+  <style>html{color:#1c1611;background:#eae3d7}body{margin:0}.palco{opacity:0}.carregando{overflow:hidden}.carregando .sbar,.carregando .topo,.carregando .hero__nome,.carregando .hero__frase,.carregando .hero__acoes{opacity:0}</style>
+  <script type="module" crossorigin src="./assets/index-D4bnilT6.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-IOvlFLsB.css">
+</head>
+<body>
+  <a class="pular" href="#pecas">Pular para as peças</a>
+
+  <header class="topo">
+  <a class="topo__marca" href="#inicio" aria-label="Maré Rústica, voltar ao início">
+    <svg class="topo__simbolo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="8" fill="none" stroke="currentColor" stroke-width="2.4" /><path d="M18.20 16.00L29.20 16.00M17.56 17.56L25.33 25.33M16.00 18.20L16.00 29.20M14.44 17.56L6.67 25.33M13.80 16.00L2.80 16.00M14.44 14.44L6.67 6.67M16.00 13.80L16.00 2.80M17.56 14.44L25.33 6.67" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none" /><circle cx="16" cy="16" r="2.6" fill="currentColor" /></svg>
+    <span class="topo__nome">maré rústica</span>
+  </a>
+  <nav class="topo__nav" aria-label="Seções">
+    <a class="topo__link" href="#pecas">Peças</a>
+    <a class="topo__link" href="#oficina">Loja</a>
+    <a class="topo__link" href="#contato">Contato</a>
+  </nav>
+  <a class="botao botao--p" href="https://wa.me/5513991203704?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Mar%C3%A9%20R%C3%BAstica%20e%20quero%20saber%20mais." target="_blank" rel="noopener"><span class="botao__texto">Pedir orçamento</span></a>
+</header>
+
+
+  <main id="inicio">
+    <section class="hero" data-cena aria-labelledby="hero-titulo">
+  <p class="hero__nome" aria-hidden="true">maré</p>
+  <div class="hero__palco" data-palco="hero" role="img" aria-label="Poltrona Ponte, em freijó com linho cru. Arraste para girar.">
+    <span class="hero__carga" aria-hidden="true"><span></span></span>
+  </div>
+  <div class="hero__pe">
+    <div class="hero__frase">
+      <h1 id="hero-titulo">Móveis de madeira para viver perto do mar.</h1>
+      <p>Mesas, cadeiras, armários e decoração, prontos na loja em Praia Grande.</p>
+    </div>
+    <div class="hero__acoes">
+      <a class="botao botao--cheio" href="https://wa.me/5513991203704?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Mar%C3%A9%20R%C3%BAstica%20e%20quero%20saber%20mais." target="_blank" rel="noopener">
+        <span class="botao__texto">Chamar no WhatsApp</span>
+        <svg class="botao__seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" /></svg>
+      </a>
+      <a class="link-sub" href="#pecas">Ver as peças</a>
+    </div>
+  </div>
+</section>
+
+
+
+    <section class="pecas secao" id="pecas" aria-labelledby="pecas-titulo">
+  <div class="caixa">
+    <header class="pecas__topo">
+      <div>
+        <h2 id="pecas-titulo" class="titulo marco" style="--i: 1">Peças da loja.</h2>
+      </div>
+      <p class="pecas__texto texto marco" style="--i: 2">Móveis de madeira para a casa e a varanda. Chame no WhatsApp para saber medidas, preço e o que já está pronto na loja.</p>
+    </header>
+
+    <ul class="pecas__grade" role="list">
+      <li class="peca marco" style="--i: 3">
+        <a class="peca__link" href="https://wa.me/5513991203704?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20quero%20saber%20mais%20sobre%3A%20Mesa%20de%20jantar." target="_blank" rel="noopener">
+          <div class="peca__fotos">
+            <img class="peca__foto" src="fotos/mare-mesa-1000.webp" srcset="fotos/mare-mesa-600.webp 600w, fotos/mare-mesa-1000.webp 1000w" sizes="(max-width: 760px) 80vw, 500px" width="1000" height="1250" alt="Mesa de jantar rústica com tampo de tábuas largas e pés quadrados, com cadeiras em volta" loading="lazy" decoding="async">
+            <span class="peca__acao" aria-hidden="true">Chamar no WhatsApp</span>
+          </div>
+          <div class="peca__info">
+            <div class="peca__linha">
+              <h3 class="peca__nome">Mesa de jantar</h3>
+              <span class="peca__preco">preço [preencher]</span>
+            </div>
+            <div class="peca__linha">
+              <span class="peca__tipo">Mesa · sala de jantar</span>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="peca marco" style="--i: 4">
+        <a class="peca__link" href="https://wa.me/5513991203704?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20quero%20saber%20mais%20sobre%3A%20Cadeira%20de%20balan%C3%A7o." target="_blank" rel="noopener">
+          <div class="peca__fotos">
+            <img class="peca__foto" src="fotos/mare-balanco-1000.webp" srcset="fotos/mare-balanco-600.webp 600w, fotos/mare-balanco-1000.webp 1000w" sizes="(max-width: 760px) 80vw, 500px" width="1000" height="1250" alt="Cadeira de balanço de madeira com encosto de ripas, no jardim em frente à loja" loading="lazy" decoding="async">
+            <span class="peca__acao" aria-hidden="true">Chamar no WhatsApp</span>
+          </div>
+          <div class="peca__info">
+            <div class="peca__linha">
+              <h3 class="peca__nome">Cadeira de balanço</h3>
+              <span class="peca__preco">preço [preencher]</span>
+            </div>
+            <div class="peca__linha">
+              <span class="peca__tipo">Cadeira · varanda e jardim</span>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="peca marco" style="--i: 5">
+        <a class="peca__link" href="https://wa.me/5513991203704?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20quero%20saber%20mais%20sobre%3A%20Arm%C3%A1rio%20com%20cristaleira." target="_blank" rel="noopener">
+          <div class="peca__fotos">
+            <img class="peca__foto" src="fotos/mare-armario-1000.webp" srcset="fotos/mare-armario-600.webp 600w, fotos/mare-armario-1000.webp 1000w" sizes="(max-width: 760px) 80vw, 500px" width="1000" height="1250" alt="Armário de cozinha rústico com portas de vidro em cima, nicho aberto e duas portas embaixo" loading="lazy" decoding="async">
+            <span class="peca__acao" aria-hidden="true">Chamar no WhatsApp</span>
+          </div>
+          <div class="peca__info">
+            <div class="peca__linha">
+              <h3 class="peca__nome">Armário com cristaleira</h3>
+              <span class="peca__preco">preço [preencher]</span>
+            </div>
+            <div class="peca__linha">
+              <span class="peca__tipo">Armário · cozinha</span>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="peca marco" style="--i: 6">
+        <a class="peca__link" href="https://wa.me/5513991203704?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20quero%20saber%20mais%20sobre%3A%20Criado-mudo%20com%20gaveta." target="_blank" rel="noopener">
+          <div class="peca__fotos">
+            <img class="peca__foto" src="fotos/mare-criado-1000.webp" srcset="fotos/mare-criado-600.webp 600w, fotos/mare-criado-1000.webp 1000w" sizes="(max-width: 760px) 80vw, 500px" width="1000" height="1250" alt="Criado-mudo de madeira de demolição com pátina azul, gaveta com puxador de ferro e prateleira de ripas" loading="lazy" decoding="async">
+            <span class="peca__acao" aria-hidden="true">Chamar no WhatsApp</span>
+          </div>
+          <div class="peca__info">
+            <div class="peca__linha">
+              <h3 class="peca__nome">Criado-mudo com gaveta</h3>
+              <span class="peca__preco">preço [preencher]</span>
+            </div>
+            <div class="peca__linha">
+              <span class="peca__tipo">Criado-mudo · quarto</span>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="peca marco" style="--i: 7">
+        <a class="peca__link" href="https://wa.me/5513991203704?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20quero%20saber%20mais%20sobre%3A%20Fruteira%203%20andares." target="_blank" rel="noopener">
+          <div class="peca__fotos">
+            <img class="peca__foto" src="fotos/mare-fruteira-1000.webp" srcset="fotos/mare-fruteira-600.webp 600w, fotos/mare-fruteira-1000.webp 1000w" sizes="(max-width: 760px) 80vw, 500px" width="1000" height="1250" alt="Fruteira de madeira com três cestos de ripas, em forma de cavalete" loading="lazy" decoding="async">
+            <span class="peca__acao" aria-hidden="true">Chamar no WhatsApp</span>
+          </div>
+          <div class="peca__info">
+            <div class="peca__linha">
+              <h3 class="peca__nome">Fruteira 3 andares</h3>
+              <span class="peca__preco">R$ 380 · 10x de R$ 38</span>
+            </div>
+            <div class="peca__linha">
+              <span class="peca__tipo">Decoração · cozinha</span>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="peca marco" style="--i: 8">
+        <a class="peca__link" href="https://wa.me/5513991203704?text=Ol%C3%A1%21%20Vi%20no%20site%20e%20quero%20saber%20mais%20sobre%3A%20Banqueta%20colorida." target="_blank" rel="noopener">
+          <div class="peca__fotos">
+            <img class="peca__foto" src="fotos/mare-banqueta-1000.webp" srcset="fotos/mare-banqueta-600.webp 600w, fotos/mare-banqueta-1000.webp 1000w" sizes="(max-width: 760px) 80vw, 500px" width="1000" height="1250" alt="Banqueta com assento de ripas de madeira de demolição em várias cores" loading="lazy" decoding="async">
+            <span class="peca__acao" aria-hidden="true">Chamar no WhatsApp</span>
+          </div>
+          <div class="peca__info">
+            <div class="peca__linha">
+              <h3 class="peca__nome">Banqueta colorida</h3>
+              <span class="peca__preco">preço [preencher]</span>
+            </div>
+            <div class="peca__linha">
+              <span class="peca__tipo">Banqueta · madeira de demolição</span>
+            </div>
+          </div>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+    <section class="processo secao" id="processo" aria-labelledby="processo-titulo">
+  <div class="caixa">
+    <header class="processo__topo">
+      <div>
+        <h2 id="processo-titulo" class="titulo marco" style="--i: 1">Da conversa à entrega.</h2>
+      </div>
+      <p class="processo__lado texto marco" style="--i: 2">Você fala direto com quem desenha e com quem faz, sem loja no meio.</p>
+    </header>
+
+    <!-- A peça nascendo: a mesma poltrona em cada etapa, no ponto em que
+         está. A sala vazia com a medida no chão, o desenho técnico, a peça crua na bancada e a mesma sala com ela
+         entregue. O desenho se traça quando a seção chega. -->
+    <ol class="etapas" role="list">
+      <li class="etapa marco" style="--i: 3">
+        <figure class="etapa__quadro">
+          <img src="fotos/processo-medida-900.webp" srcset="fotos/processo-medida-560.webp 560w, fotos/processo-medida-900.webp 900w" sizes="(max-width: 760px) 80vw, 370px" width="900" height="900" alt="A sala ainda vazia, com fita crepe no chão marcando o lugar da poltrona e a trena aberta junto à parede" loading="lazy" decoding="async">
+        </figure>
+        <div class="etapa__info">
+          <div class="etapa__linha">
+            <h3 class="etapa__nome"><span aria-hidden="true">1.</span> Conversa e medida</h3>
+            <p class="etapa__prazo">1 dia</p>
+          </div>
+          <p class="etapa__sobre">Você mostra o espaço e conta como quer usar a peça. Se preferir, vamos até aí medir.</p>
+        </div>
+      </li>
+      <li class="etapa marco" style="--i: 4">
+        <figure class="etapa__quadro etapa__quadro--desenho">
+          <svg viewBox="12 14 400 214" role="img" aria-label="Desenho técnico da poltrona, de frente e de lado, com as medidas">
+          <g class="d__cota">
+            <path pathLength="1" d="M36 46H155.8M36 41v10M155.8 41v10M32 50l8-8M151.8 50l8-8" />
+            <text x="95.9" y="33" text-anchor="middle">86</text>
+            <path pathLength="1" d="M362 76.6V190M357 76.6h10M357 190h10M358 80.6l8-8M358 194l8-8" />
+            <text x="374" y="139.3" text-anchor="start">83</text>
+            <path pathLength="1" d="M214 206H343.1M214 201v10M343.1 201v10M210 210l8-8M339.1 210l8-8" />
+            <text x="278.5" y="225" text-anchor="middle">93</text>
+            <path pathLength="1" class="d__chamada" d="M36 101.3V40M155.8 101.3V40M319.6 76.6H368M347.1 190H368M214 194v8M343.1 194v8" />
+          </g>
+          <g class="d__peca">
+            <rect pathLength="1" x="36" y="105.3" width="8.7" height="84.7" rx="2.5" />
+            <rect pathLength="1" x="147.2" y="105.3" width="8.7" height="84.7" rx="2.5" />
+            <rect pathLength="1" x="44.7" y="152.2" width="102.5" height="11.9" rx="1.2" />
+            <rect pathLength="1" x="45.7" y="127.7" width="100.5" height="24.5" rx="6.3" />
+            <rect pathLength="1" x="45.7" y="76.6" width="100.5" height="51.1" rx="7" />
+            <path pathLength="1" class="d__ripas" d="M47.5 129.5H144.3M47.5 150.4H144.3" />
+            <rect pathLength="1" x="218.8" y="127.7" width="92.4" height="24.5" rx="6.3" />
+            <rect pathLength="1" x="294.9" y="75.3" width="23.8" height="56" rx="7" transform="rotate(14 306.8 103.3)" />
+            <path pathLength="1" class="d__braco" d="M214 190L214 187.9L214 185.8L213.9 183.6L213.9 181.5L213.9 179.4L213.9 177.2L213.8 175.1L213.8 173L213.8 170.9L213.8 168.8L213.7 166.6L213.7 164.5L213.7 162.4L213.7 160.2L213.7 158.1L213.6 156L213.6 153.9L213.6 151.8L213.6 149.6L213.5 147.5L213.5 145.4L213.5 143.2L213.5 141.1L213.5 139L213.5 136.9L213.4 134.8L213.4 132.6L213.4 130.4L213.5 128.8L213.6 127.1L213.9 125.4L214.3 123.7L214.8 122.1L215.4 120.5L216.2 119L217 117.5L217.9 116L218.9 114.7L220.1 113.4L221.3 112.2L222.6 111L223.9 110L225.4 109L226.8 108.2L228.4 107.5L230 106.8L231.6 106.3L233.3 105.9L235 105.6L236.7 105.4L238.3 105.3L241.4 105.3L244.3 105.3L247.3 105.3L250.2 105.3L253.2 105.3L256.1 105.3L259.1 105.3L262 105.3L265 105.3L267.9 105.3L270.9 105.3L273.8 105.3L276.8 105.3L279.8 105.3L282.7 105.3L285.7 105.3L287.1 105.3L288.6 105.4L290 105.6L291.4 105.7L292.9 106L294.3 106.3L295.7 106.6L297.1 107L298.5 107.5L299.8 108L301.2 108.5L302.5 109.2L303.8 109.8L305.1 110.5L306.3 111.2L307.5 112L308.7 112.9L309.8 113.8L311 114.7L312 115.6L313.1 116.6L314.1 117.7L315.1 118.8L316 119.9L316.9 121L317.7 122.2L318.5 123.4L319.3 124.6L320 125.9L320.6 127.2L321.2 128.5L321.8 129.8L322.3 131.1L323 133.2L323.7 135.2L324.4 137.2L325.2 139.2L325.9 141.2L326.6 143.2L327.3 145.2L328 147.2L328.7 149.2L329.4 151.2L330.1 153.2L330.8 155.3L331.5 157.3L332.2 159.3L333 161.3L333.7 163.3L334.4 165.3L335.1 167.3L335.8 169.3L336.5 171.3L337.2 173.3L337.9 175.3L338.6 177.4L339.3 179.4L340 181.4L340.7 183.4L341.4 185.4L341.2 190L328.8 190L327.1 190.6L326.4 188.6L325.6 186.6L324.9 184.6L324.1 182.6L323.4 180.6L322.6 178.6L321.9 176.7L321.1 174.7L320.4 172.7L319.6 170.7L318.9 168.7L318.1 166.7L317.4 164.7L316.6 162.7L315.9 160.7L315.1 158.7L314.4 156.7L313.6 154.7L312.9 152.7L312.1 150.7L311.4 148.7L310.6 146.7L309.9 144.8L309.1 142.8L308.4 140.8L307.6 138.8L306.9 136.8L306.6 136L306.3 135.2L305.9 134.5L305.5 133.7L305.1 133L304.6 132.3L304.2 131.6L303.7 130.9L303.1 130.3L302.6 129.7L302 129.1L301.4 128.5L300.8 127.9L300.2 127.3L299.6 126.8L298.9 126.3L298.2 125.9L297.5 125.4L296.8 125L296.1 124.6L295.3 124.2L294.6 123.9L293.8 123.6L293 123.3L292.2 123L291.4 122.8L290.6 122.6L289.8 122.5L289 122.3L288.1 122.2L287.3 122.2L286.5 122.1L285.6 122.1L282.7 122.1L279.8 122.1L276.8 122.1L273.8 122.1L270.9 122.1L267.9 122.1L265 122.1L262 122.1L259.1 122.1L256.1 122.1L253.2 122.1L250.2 122.1L247.3 122.1L244.3 122.1L241.4 122.1L238.5 122.1L237.8 122.1L237.2 122.1L236.7 122.2L236.1 122.4L235.6 122.5L235 122.7L234.5 123L234 123.2L233.5 123.6L233 123.9L232.6 124.3L232.2 124.7L231.8 125.1L231.4 125.6L231.1 126.1L230.8 126.6L230.6 127.1L230.3 127.6L230.1 128.2L230 128.8L229.9 129.3L229.8 129.9L229.8 130.6L229.8 132.6L229.8 134.8L229.7 136.9L229.7 139L229.7 141.1L229.7 143.2L229.7 145.4L229.7 147.5L229.6 149.6L229.6 151.8L229.6 153.9L229.6 156L229.5 158.1L229.5 160.2L229.5 162.4L229.5 164.5L229.5 166.6L229.4 168.8L229.4 170.9L229.4 173L229.4 175.1L229.3 177.2L229.3 179.4L229.3 181.5L229.3 183.6L229.2 185.8L229.2 187.9L229.2 190Z" />
+          </g>
+        </svg>
+          <figcaption class="d__legenda">Medidas em cm · Poltrona Ponte</figcaption>
+        </figure>
+        <div class="etapa__info">
+          <div class="etapa__linha">
+            <h3 class="etapa__nome"><span aria-hidden="true">2.</span> Desenho</h3>
+            <p class="etapa__prazo">3 dias úteis</p>
+          </div>
+          <p class="etapa__sobre">Você recebe o projeto com as medidas e a madeira, e ajusta até ficar do seu jeito.</p>
+        </div>
+      </li>
+      <li class="etapa marco" style="--i: 5">
+        <figure class="etapa__quadro">
+          <img src="fotos/processo-bancada-900.webp" srcset="fotos/processo-bancada-560.webp 560w, fotos/processo-bancada-900.webp 900w" sizes="(max-width: 760px) 80vw, 370px" width="900" height="900" alt="A poltrona em freijó cru, sem óleo e sem almofadas, montada na bancada com marcas de lápis" loading="lazy" decoding="async">
+        </figure>
+        <div class="etapa__info">
+          <div class="etapa__linha">
+            <h3 class="etapa__nome"><span aria-hidden="true">3.</span> Bancada</h3>
+            <p class="etapa__prazo">30 a 40 dias</p>
+          </div>
+          <p class="etapa__sobre">A madeira vira peça na bancada, com encaixe e cavilha. Mandamos fotos do andamento.</p>
+        </div>
+      </li>
+      <li class="etapa marco" style="--i: 6">
+        <figure class="etapa__quadro">
+          <img src="fotos/processo-entrega-900.webp" srcset="fotos/processo-entrega-560.webp 560w, fotos/processo-entrega-900.webp 900w" sizes="(max-width: 760px) 80vw, 370px" width="900" height="900" alt="A mesma sala com a poltrona recém-colocada junto à parede, as mantas e o carrinho da entrega ao lado" loading="lazy" decoding="async">
+        </figure>
+        <div class="etapa__info">
+          <div class="etapa__linha">
+            <h3 class="etapa__nome"><span aria-hidden="true">4.</span> Entrega</h3>
+            <p class="etapa__prazo">dia marcado</p>
+          </div>
+          <p class="etapa__sobre">Levamos, montamos e conferimos tudo no lugar. Mais longe, vai em caixa de madeira.</p>
+        </div>
+      </li>
+    </ol>
+
+    <a class="processo__acao botao botao--cheio marco" style="--i: 7" href="https://wa.me/5513991203704?text=Ol%C3%A1!%20Quero%20come%C3%A7ar%20um%20projeto%20com%20a%20Mar%C3%A9%20R%C3%BAstica." target="_blank" rel="noopener">
+      <span class="botao__texto">Começar pelo WhatsApp</span>
+      <svg class="botao__seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" /></svg>
+    </a>
+  </div>
+</section>
+
+
+    <section class="oficina" id="oficina" data-cena aria-labelledby="oficina-titulo">
+  <div class="caixa oficina__topo">
+    <div>
+      <h2 id="oficina-titulo" class="titulo marco" style="--i: 1">Venha ver de perto.</h2>
+    </div>
+    <p class="oficina__lado texto marco" style="--i: 2">A loja fica na Av. Pres. Kennedy, em Praia Grande, com os móveis montados para você sentar, abrir as portas e escolher.</p>
+  </div>
+
+  <!-- Galeria que cresce: a fileira de fotos fica no pé do texto; presa, a
+       do meio abre até a tela inteira e as vizinhas saem pelas bordas. A do meio é uma janela (clip-path) sobre a foto
+       já do tamanho da tela, então a imagem nunca estica. -->
+  <div class="galeria" data-galeria>
+    <div class="galeria__palco">
+      <figure class="galeria__foto" data-g="-2"><img src="fotos/oficina-cavacos-640.webp" width="640" height="800" alt="Cristaleira estreita de madeira com portas de vidro, dentro da loja" loading="lazy" decoding="async"></figure>
+      <figure class="galeria__foto" data-g="-1"><img src="fotos/oficina-pessoa-640.webp" width="640" height="800" alt="Banco e duas poltronas com encosto entalhado na calçada da loja" loading="lazy" decoding="async"></figure>
+      <figure class="galeria__centro" data-g="0">
+        <picture>
+          <source media="(max-width: 760px)" srcset="fotos/oficina-geral-alta-1080.webp" width="1080" height="1920">
+          <img src="fotos/oficina-geral-2400.webp" srcset="fotos/oficina-geral-1400.webp 1400w, fotos/oficina-geral-2400.webp 2400w" sizes="100vw" width="2400" height="1600" alt="Banco e poltronas de ripas no jardim em frente à loja, com mais móveis atrás da vitrine" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <figure class="galeria__foto" data-g="1"><img src="fotos/oficina-artesao-640.webp" width="640" height="800" alt="Banquinhos de madeira empilhados em pirâmide no salão da loja" loading="lazy" decoding="async"></figure>
+      <figure class="galeria__foto" data-g="2"><img src="fotos/oficina-oleo-640.webp" width="640" height="800" alt="Dois aparadores de madeira com prateleiras de ripas no jardim da loja" loading="lazy" decoding="async"></figure>
+      <div class="galeria__legenda">
+        <p class="galeria__frase">Tem muito mais na loja do que cabe aqui.</p>
+        <a class="link-sub link-sub--claro" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Pres.%20Kennedy%2C%205987%2C%20Praia%20Grande%20SP" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="selos" aria-labelledby="selos-titulo">
+  <div class="caixa">
+    <h2 id="selos-titulo" class="oculto">O que vai junto com cada peça</h2>
+    <ul class="selos__lista" role="list">
+      <li class="selo marco" style="--i: 1">
+        <svg class="selo__icone" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M22 6.5c8.6 0 15.5 6.9 15.5 15.5S30.6 37.5 22 37.5 6.5 30.6 6.5 22c0-5 2.4-9.5 6.1-12.3" />
+          <path d="M22 12c5.6 0 10 4.4 10 10s-4.4 10-10 10-10-4.4-10-10c0-3.2 1.5-6.1 3.9-7.9" />
+          <path d="M22 17.5c2.5 0 4.5 2 4.5 4.5s-2 4.5-4.5 4.5-4.5-2-4.5-4.5" />
+          <path d="M23.5 22 31 10.5" />
+        </svg>
+        <h3 class="selo__nome">Madeira com origem</h3>
+        <p class="selo__texto">Cada tábua chega à oficina com nota fiscal e documento de origem florestal.</p>
+      </li>
+      <li class="selo marco" style="--i: 2">
+        <svg class="selo__icone" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M5.5 15.5h16v13h-16M38.5 15.5h-16v13h16" />
+          <rect x="15" y="19.5" width="14" height="5" rx="2.5" />
+          <path d="M18 19.5v5M21 19.5v5M24 19.5v5" />
+        </svg>
+        <h3 class="selo__nome">Encaixe, não parafuso</h3>
+        <p class="selo__texto">Cavilha, espiga e rabo de andorinha seguram a peça por décadas, e ela aguenta mudança.</p>
+      </li>
+      <li class="selo marco" style="--i: 3">
+        <svg class="selo__icone" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M22 6c4.8 6.4 9 11.6 9 16.6a9 9 0 0 1-18 0C13 17.6 17.2 12.4 22 6Z" />
+          <path d="M18 24.5c.4 2.3 2 3.8 4.2 4.1" />
+          <path d="M5.5 38c4.5-2.2 8.5-2.2 12 0s7.5 2.2 11 0 7.5-2.2 10 0" />
+        </svg>
+        <h3 class="selo__nome">Óleo natural</h3>
+        <p class="selo__texto">Acabamento em óleo e cera, sem verniz. Riscou, lixa de leve e passa óleo de novo.</p>
+      </li>
+      <li class="selo marco" style="--i: 4">
+        <svg class="selo__icone" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M22 5.5l3.3 2.6 4.1-.6 1.6 3.9 3.9 1.6-.6 4.1 2.6 3.3-2.6 3.3.6 4.1-3.9 1.6-1.6 3.9-4.1-.6L22 35.3l-3.3-2.6-4.1.6-1.6-3.9-3.9-1.6.6-4.1L7.1 20.4l2.6-3.3-.6-4.1 3.9-1.6 1.6-3.9 4.1.6Z" />
+          <path d="M16 33.5 13 40l4.2-1.2 2.4 3.4 1.6-6.5M28 33.5l3 6.5-4.2-1.2-2.4 3.4-1.6-6.5" />
+          <text x="22" y="25.2" text-anchor="middle">5</text>
+        </svg>
+        <h3 class="selo__nome">Garantia de 5 anos</h3>
+        <p class="selo__texto">Contra defeito de fabricação, com visita da oficina para ajustar o que precisar.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+    <section class="clientes secao" id="clientes" aria-labelledby="clientes-titulo">
+  <div class="caixa">
+    <h2 id="clientes-titulo" class="oculto">Quem já tem uma peça da oficina</h2>
+
+    <!-- Depoimentos: citação grande com as aspas apagadas na primeira linha, a foto
+         que o cliente mandou de um lado e a do próximo do outro, setas em pílulas. -->
+    <div class="clientes__palco" data-clientes>
+      <div class="clientes__fotos revela" style="--i: 1">
+        <img class="clientes__foto is-ativa" data-i="0" src="fotos/cliente-mesa-1100.webp" srcset="fotos/cliente-mesa-640.webp 640w, fotos/cliente-mesa-1100.webp 1100w" sizes="(max-width: 760px) 92vw, 320px" width="1100" height="1375" alt="A Mesa Andorinha na sala de jantar da Helena e do Marcos" loading="lazy" decoding="async">
+        <img class="clientes__foto" data-i="1" src="fotos/cliente-poltrona-1100.webp" srcset="fotos/cliente-poltrona-640.webp 640w, fotos/cliente-poltrona-1100.webp 1100w" sizes="(max-width: 760px) 92vw, 320px" width="1100" height="1375" alt="A Poltrona Ponte no canto da sala do Rafael, com um livro aberto no assento" loading="lazy" decoding="async">
+        <img class="clientes__foto" data-i="2" src="fotos/cliente-estante-1100.webp" srcset="fotos/cliente-estante-640.webp 640w, fotos/cliente-estante-1100.webp 1100w" sizes="(max-width: 760px) 92vw, 320px" width="1100" height="1375" alt="A Estante Encaixe no escritório da Marta" loading="lazy" decoding="async">
+      </div>
+
+      <div class="clientes__citacoes marco" style="--i: 2">
+        <figure class="depo is-ativo" data-i="0">
+          <blockquote class="depo__frase"><span class="depo__aspas" aria-hidden="true">“</span>Coube no milímetro que a gente mediu e chegou montada no dia marcado. Virou o lugar da casa onde tudo acontece.</blockquote>
+          <figcaption class="depo__quem"><strong>Helena e Marcos</strong><span>Mesa Andorinha, 2,40 m, em carvalho</span></figcaption>
+        </figure>
+        <figure class="depo" data-i="1" aria-hidden="true">
+          <blockquote class="depo__frase"><span class="depo__aspas" aria-hidden="true">“</span>Pedi o assento dois dedos mais fundo, porque leio com as pernas cruzadas. Em três dias veio o desenho. Virou o meu canto da casa.</blockquote>
+          <figcaption class="depo__quem"><strong>Rafael</strong><span>Poltrona Ponte, em freijó com linho cru</span></figcaption>
+        </figure>
+        <figure class="depo" data-i="2" aria-hidden="true">
+          <blockquote class="depo__frase"><span class="depo__aspas" aria-hidden="true">“</span>Já mudei duas vezes e a estante foi junto: desmonta tirando as cunhas, sem um parafuso, e volta inteira.</blockquote>
+          <figcaption class="depo__quem"><strong>Marta</strong><span>Estante Encaixe, em carvalho</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="clientes__setas marco" style="--i: 3">
+        <button class="seta" type="button" data-dir="-1" aria-label="Depoimento anterior">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" /></svg>
+        </button>
+        <button class="seta" type="button" data-dir="1" aria-label="Próximo depoimento">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+        </button>
+      </div>
+
+      <button class="clientes__proxima revela" style="--i: 2" type="button" data-dir="1" aria-label="Ver o próximo depoimento">
+        <img class="clientes__previa is-ativa" data-i="1" src="fotos/cliente-poltrona-640.webp" width="640" height="800" alt="" loading="lazy" decoding="async">
+        <img class="clientes__previa" data-i="2" src="fotos/cliente-estante-640.webp" width="640" height="800" alt="" loading="lazy" decoding="async">
+        <img class="clientes__previa" data-i="0" src="fotos/cliente-mesa-640.webp" width="640" height="800" alt="" loading="lazy" decoding="async">
+      </button>
+    </div>
+  </div>
+</section>
+
+
+    <section class="duvidas secao" id="duvidas" aria-labelledby="duvidas-titulo">
+  <div class="caixa duvidas__caixa">
+    <!-- Cartões empilhados no meio da página, cada um com o botão redondo que vira × quando abre. Embaixo, o "não
+         achou a sua?". -->
+    <h2 id="duvidas-titulo" class="titulo duvidas__titulo marco" style="--i: 1">Perguntas frequentes</h2>
+
+    <ol class="perguntas" role="list" data-perguntas>
+      <li class="pergunta is-aberta marco" style="--i: 2">
+        <h3>
+          <button class="pergunta__botao" type="button" aria-expanded="true" aria-controls="resposta-1" id="pergunta-1">
+            <span class="pergunta__texto">Quanto tempo leva do pedido à entrega?</span>
+            <span class="pergunta__sinal" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="pergunta__resposta" id="resposta-1" role="region" aria-labelledby="pergunta-1">
+          <div><p>O desenho fica pronto em até 3 dias úteis. Aprovado o projeto, a peça leva de 30 a 40 dias na bancada, e a entrega é marcada com você: no total, até 45 dias.</p></div>
+        </div>
+      </li>
+      <li class="pergunta marco" style="--i: 3">
+        <h3>
+          <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="resposta-2" id="pergunta-2">
+            <span class="pergunta__texto">Vocês entregam em outras cidades?</span>
+            <span class="pergunta__sinal" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="pergunta__resposta" id="resposta-2" role="region" aria-labelledby="pergunta-2">
+          <div><p>Entregamos em todo o país. Até 150 km da oficina, a nossa equipe leva e monta. Mais longe, a peça vai por transportadora, numa caixa de madeira, com o guia de montagem e uma chamada de vídeo com a gente.</p></div>
+        </div>
+      </li>
+      <li class="pergunta marco" style="--i: 4">
+        <h3>
+          <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="resposta-3" id="pergunta-3">
+            <span class="pergunta__texto">Posso ver a madeira antes de fechar?</span>
+            <span class="pergunta__sinal" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="pergunta__resposta" id="resposta-3" role="region" aria-labelledby="pergunta-3">
+          <div><p>Pode. A gente manda pelo correio uma amostra de cada madeira, já com óleo. Se preferir, venha ver na oficina, com hora marcada.</p></div>
+        </div>
+      </li>
+      <li class="pergunta marco" style="--i: 5">
+        <h3>
+          <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="resposta-4" id="pergunta-4">
+            <span class="pergunta__texto">Como funciona o pagamento?</span>
+            <span class="pergunta__sinal" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="pergunta__resposta" id="resposta-4" role="region" aria-labelledby="pergunta-4">
+          <div><p>Metade na aprovação do projeto e metade na entrega, no Pix ou no cartão em até 10 vezes.</p></div>
+        </div>
+      </li>
+      <li class="pergunta marco" style="--i: 6">
+        <h3>
+          <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="resposta-5" id="pergunta-5">
+            <span class="pergunta__texto">E se a peça não couber no espaço?</span>
+            <span class="pergunta__sinal" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="pergunta__resposta" id="resposta-5" role="region" aria-labelledby="pergunta-5">
+          <div><p>A medida é responsabilidade nossa: conferimos tudo antes de cortar a madeira, por foto ou na visita. Se a peça chegar fora da medida combinada, a gente refaz.</p></div>
+        </div>
+      </li>
+      <li class="pergunta marco" style="--i: 7">
+        <h3>
+          <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="resposta-6" id="pergunta-6">
+            <span class="pergunta__texto">Como cuido da madeira em casa?</span>
+            <span class="pergunta__sinal" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="pergunta__resposta" id="resposta-6" role="region" aria-labelledby="pergunta-6">
+          <div><p>Pano seco no dia a dia e uma demão de óleo por ano. A peça vai com um kit de manutenção, e a garantia contra defeito de fabricação é de 5 anos.</p></div>
+        </div>
+      </li>
+    </ol>
+
+    <div class="duvidas__cartao marco" style="--i: 8">
+      <p>Não achou a sua? Pergunte no WhatsApp. Quem responde é quem faz.</p>
+      <a class="botao botao--linha" href="https://wa.me/5513991203704?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20as%20pe%C3%A7as%20da%20Mar%C3%A9%20R%C3%BAstica." target="_blank" rel="noopener">
+        <span class="botao__texto">Falar com a oficina</span>
+        <svg class="botao__seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" /></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="rodape" id="contato" aria-labelledby="rodape-titulo">
+  <!-- Fecho escuro com título de dois tons e colunas embaixo, e o nome enorme no pé. A poltrona (ou o sofá) que a pessoa montou no configurador volta assentando na frente
+       do nome, como no hero. -->
+  <div class="caixa rodape__topo">
+    <h2 id="rodape-titulo" class="rodape__titulo marco" style="--i: 0"><span>Vem conhecer a loja?</span> <span class="rodape__titulo-2">Ou chame a gente no WhatsApp.</span></h2>
+    <div class="rodape__acoes marco" style="--i: 1">
+      <a class="botao botao--claro" href="https://wa.me/5513991203704?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Mar%C3%A9%20R%C3%BAstica%20e%20quero%20saber%20mais." target="_blank" rel="noopener">
+        <span class="botao__texto">Chamar no WhatsApp</span>
+        <svg class="botao__seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" /></svg>
+      </a>
+      <a class="link-sub link-sub--claro" href="mailto:">[preencher e-mail]</a>
+    </div>
+  </div>
+
+  <div class="rodape__cena">
+    <p class="rodape__nome" aria-hidden="true">maré</p>
+    <div class="rodape__palco" data-palco="fim" role="img" aria-label="A peça montada no configurador. Arraste para girar."></div>
+  </div>
+
+  <div class="caixa rodape__colunas">
+    <div class="rodape__col">
+      <h3>Loja</h3>
+      <p>Av. Pres. Kennedy, 5987, Praia Grande (SP), 11703-200. [preencher horário]</p>
+    </div>
+    <div class="rodape__col">
+      <h3>Contato</h3>
+      <ul role="list">
+        <li><a class="rodape__link" href="https://wa.me/5513991203704?text=Ol%C3%A1!%20Quero%20come%C3%A7ar%20um%20projeto%20com%20a%20Mar%C3%A9%20R%C3%BAstica." target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a class="rodape__link" href="tel:+5513991203704">(13) 99120-3704</a></li>
+        <li><a class="rodape__link" href="mailto:">[preencher e-mail]</a></li>
+      </ul>
+    </div>
+    <div class="rodape__col">
+      <h3>Redes</h3>
+      <ul role="list">
+        <li><a class="rodape__link" href="https://www.instagram.com/marerustica/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a class="rodape__link" href="https://marerustica.com.br" target="_blank" rel="noopener">marerustica.com.br</a></li>
+      </ul>
+    </div>
+    <div class="rodape__col">
+      <h3>Site</h3>
+      <ul role="list">
+        <li><a class="rodape__link" href="#pecas">Peças</a></li>
+        <li><a class="rodape__link" href="#oficina">Loja</a></li>
+        <li><a class="rodape__link" href="#duvidas">Dúvidas</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="caixa rodape__base">
+    <p>© 2026 Maré Rústica Móveis e Decorações</p>
+    <a class="link-sub link-sub--claro" href="#inicio">Voltar ao topo</a>
+  </div>
+</footer>
+
+
+  <canvas class="palco" aria-hidden="true"></canvas>
+</body>
+</html>
